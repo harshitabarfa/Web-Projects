@@ -1,0 +1,300 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: sans-serif;
+}
+
+header {
+  background-color: rgba(245, 245, 245, 0.103);
+  border: 1px solid gainsboro;
+  border-radius: 5px;
+  padding-bottom: 10px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 25px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li {
+  list-style: none;
+  margin: 0 23px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: black;
+}
+
+nav ul li a:hover {
+  color: rgba(48, 47, 47, 0.801);
+  font-size: 1.01rem;
+}
+
+nav ul li img {
+  height: 5vh;
+}
+
+.left img {
+  height: 3vh;
+  width: 14vw;
+}
+
+.landingpage {
+  text-align: center;
+}
+
+.landingpage img {
+  height: 45vh;
+  width: 55vw;
+  padding-top: 65px;
+}
+
+.landingpage h1 {
+  padding-top: 60px;
+  font-size: 2.5rem;
+}
+
+.landingpage p {
+  padding-top: 24px;
+  font-size: 1.35rem;
+}
+
+button {
+  border: 1px solid rgba(0, 0, 255, 0.685);
+  background-color: rgba(0, 0, 255, 0.685);
+  color: white;
+  font-weight: bold;
+  margin-top: 43px;
+  height: 6vh;
+  width: 15vw;
+  border-radius: 5px;
+  font-size: 1.1rem;
+}
+
+button:hover {
+  background-color: black;
+}
+
+.container {
+  margin-top: 180px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.left1 img {
+  height: 50vh;
+}
+
+.right1 p {
+  padding-top: 24px;
+  line-height: 28px;
+}
+
+#points p {
+  font-size: 1rem;
+  font-family: sans-serif;
+}
+
+.images img {
+  width: 40vw;
+}
+
+.container1 {
+  margin-top: 180px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.left2 h3 {
+  padding-top: 33px;
+}
+
+.left2 p {
+  padding-top: 10px;
+  line-height: 27px;
+}
+
+.right2 img {
+  height: 80vh;
+}
+
+.links {
+  position: absolute;
+  top: 293%;
+  left: 58%;
+}
+
+.links a {
+  text-decoration: none;
+  color: blue;
+  font-size: 1.1rem;
+  font-family: sans-serif;
+}
+
+.links a:hover {
+  color: black;
+}
+
+.container2 {
+  margin-top: 180px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.left3 p {
+  padding-top: 30px;
+  line-height: 27px;
+}
+
+.left3 a {
+  text-decoration: none;
+  color: blue;
+}
+
+.left3 a:hover {
+  color: black;
+}
+
+.right3,
+.bx {
+  border: 1px solid black;
+  border-radius: 4px;
+  height: 18vh;
+  width: 17vw;
+  text-align: center;
+  padding: 15px;
+}
+
+.container4 {
+  margin-top: 180px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.right4 p {
+  padding-top: 30px;
+  line-height: 27px;
+}
+
+.right4 a {
+  text-decoration: none;
+  color: blue;
+}
+
+.right4 a:hover {
+  color: black;
+}
+
+.container5 {
+  margin-top: 160px;
+  text-align: center;
+}
+
+.conatiner5 h1 {
+  font-size: 3rem;
+}
+
+.container5 p {
+  padding-top: 25px;
+  font-size: 1.3rem;
+}
+
+.footer1 {
+  margin-top: 180px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.foot1 img {
+  height: 4vh;
+  width: 8vw;
+}
+
+.foot1 p {
+  padding-top: 30px;
+  line-height: 27px;
+}
+
+.foot2, .foot3, .foot4, ul{
+  list-style: none;
+}
+
+.foot2 ul li a {
+  text-decoration: none;
+  color: gray;
+  line-height: 27px;
+}
+
+.foot2 ul li a:hover {
+  color: blue;
+}
+
+.foot3 ul li a {
+  text-decoration: none;
+  color: grey;
+  line-height: 27px;
+}
+
+.foot3 ul li a:hover {
+  color: blue;
+}
+
+.foot4 ul li a {
+  text-decoration: none;
+  color: grey;
+  line-height: 27px;
+}
+
+.foot4 ul li a:hover {
+  color: blue;
+}
+
+.para {
+  margin-top: 120px;
+}
+
+.para p {
+  padding: 50px;
+  line-height: 27px;
+  color: grey;
+}
+
+.footer2 {
+  background-color: rgba(245, 245, 245, 0.103);
+  border: 1px solid gainsboro;
+  border-radius: 5px;
+  padding-top: 15px;
+  height: 5vh;
+  text-align: center;
+}
+
+.footer2 ul li {
+  display: inline;
+  align-items: center;
+  padding: 20px;
+}
+
+.footer2 ul li a {
+  text-decoration: none;
+  color: grey;
+}
+
+.footer2 ul li a:hover{
+  color: blue;
+}

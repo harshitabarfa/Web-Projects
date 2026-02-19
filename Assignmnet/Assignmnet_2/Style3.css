@@ -1,0 +1,9 @@
+.Name{
+    color: red;
+    text-align: center;
+}
+
+.Class, .Roll_No, .Address{
+    color: blue;
+    text-align: center;
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colored Rows</title>
+    <style>
+        .row {
+            display: flex;
+            margin-bottom: 5px;
+        }
+        .row div {
+            height: 20px;
+        }
+        .red { background-color: red; }
+        .blue { background-color: blue; }
+        .green { background-color: green; }
+        .orange { background-color: orange; }
+        .row1 .red { width: 50%; }
+        .row1 .blue { width: 50%; }
+        .row2 .green { width: 95%; }
+        .row2 .blue { width: 5%; }
+        .row3 .red { width: 5%; }
+        .row3 .green { width: 90%; }
+        .row3 .blue { width: 5%}
+        .row4 .red { width: 95%; }
+        .row4 .blue { width: 5%; }
+        .row5 .green { width: 100%; }
+        .row5 .red { position: relative; left: 50%; height: 12px; width: 20px; margin-top: 4px;}
+        .row6 .red { width: 100%; }
+        .row6 .blue { position: relative; left: 49.5%; height: 19.5px; width: 40px;}
+        .row7 .red { width: 5%; }
+        .row7 .blue { width: 95%; }
+        .row7 .green {margin-top: 7px; height: 5px; width: 100%;}
+        .row8 .orange { width: 5%; }
+        .row8 .green { width: 30%; }
+        .row8 .orange { width: 5%; }
+        .row8 .green { width: 30%; }
+        .row8 .orange { width: 5%;}
+        .row8 .green { width: 30%; }
+        .row8 .orange { width: 5%; }
+        .row8 .green { width: 30%; }
+        .row8 .orange { width: 5%; }
+        .row9 .orange { width: 20%; }
+        .row9 .green { width: 2%; }
+        .row9 .orange { width: 20%; }
+        .row9 .green { width: 2%; }
+        .row9 .orange { width: 20%; }
+        .row9 .green { width: 2%; }
+        .row9 .orange { width: 20%; }
+        .row9 .green { width: 2%; }
+        .row9 .orange { width: 20%; }
+    </style>
+</head>
+<body>
+    <div>Row1</div>
+    <div class="row row1">
+        <div class="red"></div>
+        <div class="blue"></div>
+    </div>
+    <div>Row2</div>
+    <div class="row row2">
+        <div class="green"></div>
+        <div class="blue"></div>
+    </div>
+    <div>Student TODOs</div>
+    <div>Row3</div>
+    <div class="row row3">
+        <div class="red"></div>
+        <div class="green"></div>
+        <div class="blue"></div>
+    </div>
+    <div>Row4</div>
+    <div class="row row4">
+        <div class="red"></div>
+        <div class="blue"></div>
+    </div>
+    <div>Row5</div>
+    <div class="row row5">
+        <div class="green"><div class="red"></div></div>
+    </div>
+    <div>Row6</div>
+    <div class="row row6">
+        <div class="red"><div class="blue"></div></div>
+    </div>
+    <Div>Row7</Div>
+    <div class="row row7">
+        <div class="red"></div>
+        <div class="blue"><div class="green"></div></div>
+    </div>
+    <div>Row8</div>
+    <div class="row row8">
+        <div class="orange"></div>
+        <div class="green"></div>
+        <div class="orange"></div>
+        <div class="green"></div>
+        <div class="orange"></div>
+        <div class="green"></div>
+        <div class="orange"></div>
+        <div class="green"></div>
+        <div class="orange"></div>
+    </div>
+    <Div>Row9</Div>
+    <div class="row row9">
+        <div class="orange"></div>
+        <div class="green"></div>
+        <div class="orange"></div>
+        <div class="green"></div>
+        <div class="orange"></div>
+        <div class="green"></div>
+        <div class="orange"></div>
+        <div class="green"></div>
+        <div class="orange"></div>
+    </div>
+</body>
+</html>

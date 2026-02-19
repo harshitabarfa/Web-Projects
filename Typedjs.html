@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typed js</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
+
+        .left {
+            font-size: 1.5rem;
+            margin-top: 200px;
+            text-align: center;
+            line-height: px;
+        }
+
+        h2 {
+            color: blueviolet;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="left">
+            <span class="element"></span>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('.element', {
+            strings: ["Hello!! My Name Is <h2>Harshita Barfa.</h2> <br>I'm A Passionate Web Developer. <br><br> <h2>Contact Me...!!</h2><br> Mobile Number:- 9752632166 <br> Email:- harshitabarfa3@gmail.com"],
+            typeSpeed: 30
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+.container {
+  border: 2px solid rgb(34, 138, 199);
+  height: 530px;
+  width: 400px;
+  margin-top: 30px;
+  margin-left: 35%;
+}
+h1 {
+  text-align: center;
+}
+label {
+  display: block;
+  margin: 10px 0 0 90px;
+}
+input[type="text"],
+input[type="E-mail"],
+input[type="password"],
+select,
+textarea {
+    margin-top: 10px;
+  width: 55%;
+  margin-left: 90px;
+}
+button {
+  background-color: rgb(34, 138, 199);
+  width: 227px;
+  height: 30px;
+  margin-left: 90px
+}

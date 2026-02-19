@@ -1,0 +1,313 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  margin-top: 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+nav ul li img {
+  height: 10vh;
+  width: 10vw;
+}
+
+.right0 ul li a {
+  padding: 15px;
+  color: black;
+  text-decoration: none;
+}
+
+.right0 ul li a:hover {
+  color: rgba(165, 42, 42, 0.952);
+  cursor: pointer;
+}
+
+.hero {
+  padding-top: 70px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.left1 h1 {
+  font-size: 3.7rem;
+}
+
+.left1 p {
+  padding-top: 10px;
+  line-height: 25px;
+}
+
+.left1 button {
+  margin-top: 25px;
+  border: 1px solid rgba(165, 42, 42, 0.658);
+  border-radius: 5px;
+  height: 5vh;
+  width: 10vw;
+  color: white;
+  font-weight: 50px;
+  background-color: rgba(165, 42, 42, 0.952);
+}
+
+.left1 button:hover {
+  color: rgba(0, 0, 0, 0.514);
+}
+.right1 img {
+  height: 65vh;
+  width: 38vw;
+}
+
+.content {
+  padding-top: 150px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.left2 h1 {
+  font-size: 3rem;
+}
+
+.left2 p {
+  padding-top: 30px;
+  line-height: 25px;
+}
+
+.right2 img {
+  padding: 7px;
+  height: 12vh;
+  width: 12vw;
+}
+
+.main {
+  padding-top: 170px;
+  display: flex;
+}
+
+.main img {
+  height: 15vh;
+  padding-left: 150px;
+}
+
+.main h2 {
+  padding-top: 10px;
+  padding-left: 100px;
+}
+
+.main p {
+  padding-left: 100px;
+  line-height: 23px;
+}
+
+.container {
+  padding-top: 170px;
+  text-align: center;
+}
+
+.container h1 {
+  font-size: 2.5rem;
+}
+
+.container p {
+  font-size: 1.3rem;
+  padding-top: 30px;
+}
+
+.boxes {
+  padding-top: 80px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.box1 {
+  border: 1px solid black;
+  padding-top: 25px;
+  border-radius: 5px;
+  height: 100vh;
+  width: 25vw;
+  text-align: center;
+  line-height: 20px;
+}
+
+.box1 p {
+  padding-top: 10px;
+}
+
+.box1 button {
+  height: 4vh;
+  width: 10vw;
+  border: 1px solid black;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.box1 button:hover {
+  color: rgba(0, 0, 0, 0.616);
+}
+
+.box2 {
+  border: 1px solid black;
+  padding-top: 25px;
+  border-radius: 5px;
+  height: 100vh;
+  width: 25vw;
+  text-align: center;
+  line-height: 20px;
+}
+
+.box2 p {
+  padding-top: 10px;
+}
+
+.box2 button:hover {
+  color: rgba(0, 0, 0, 0.616);
+}
+
+.box2 button {
+  height: 4vh;
+  width: 10vw;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.box3 {
+  border: 1px solid black;
+  padding-top: 25px;
+  border-radius: 5px;
+  height: 100vh;
+  width: 25vw;
+  text-align: center;
+  line-height: 20px;
+}
+
+.box3 p {
+  padding-top: 10px;
+}
+
+.box3 button:hover {
+  color: rgba(0, 0, 0, 0.616);
+}
+
+.box3 button {
+  height: 4vh;
+  width: 10vw;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.heroes {
+  display: flex;
+  justify-content: center;
+  padding-top: 180px;
+}
+
+.heroes h2 {
+  font-size: 2.8rem;
+}
+
+.heroes p {
+  font-size: 1.2rem;
+  padding-top: 30px;
+}
+
+.right3 img {
+  height: 26vh;
+  width: 15vw;
+  padding-left: 150px;
+}
+
+.boxess {
+  display: flex;
+  justify-content: center;
+}
+
+.bigbox {
+  text-align: center;
+  padding-top: 60px;
+  height: 35vh;
+  width: 80vw;
+  border: 1px solid black;
+  border-radius: 8px;
+}
+
+.bigbox h1 {
+  font-size: 3rem;
+}
+
+.bigbox button {
+  border: 1px solid rgba(165, 42, 42, 0.658);
+  background-color: rgba(165, 42, 42, 0.952);
+  border-radius: 5px;
+  height: 9vh;
+  width: 18vw;
+  color: white;
+  font-size: 1rem;
+}
+
+.bigbox button img {
+  height: 5vh;
+}
+
+.bigbox button:hover {
+  color: rgba(0, 0, 0, 0.616);
+}
+
+.footer {
+  background-color: rgba(165, 42, 42, 0.952);
+  height: 200px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.footer > div {
+  width: 10%;
+}
+
+.footer a {
+  color: White;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: rgba(255, 255, 255, 0.397);
+  cursor: pointer;
+}
+
+.foot1,
+.foot2,
+p {
+  line-height: 30px;
+}
+
+footer {
+  padding-top: 50px;
+  background-color: rgba(165, 42, 42, 0.952);
+  color: white;
+  text-align: center;
+  height: 9vh;
+}

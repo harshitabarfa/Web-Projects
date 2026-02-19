@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+            background-color: black;
+        }
+
+        .hero {
+            display: flex;
+            padding-left: 230px;
+        }
+
+        .img img {
+            height: 99vh;
+            width: 26vw;
+        }
+
+        .content {
+            width: 40vw;
+            height: 87vh;
+            background-color: white;
+            padding-top: 80px;
+            padding-left: 40px;
+        }
+
+        .one, .two, p {
+            font-weight: 600;
+            font-size: 1.10rem;
+            line-height: 25px;
+        }
+
+        .bx{
+            border: 1px solid rgba(128, 128, 128, 0.329);
+            border-radius: 5px;
+            padding: 10px;
+            width: 35vw;
+        }
+
+        #box,
+        #box1,
+        #box2 {
+            padding: 10px;
+        }
+
+        .btn{
+            margin-top: 20px;
+            height: 5vh;
+            width: 10vw;
+            background-color: rgba(0, 128, 0, 0.856);
+            border: 1px solid green;
+            border-radius: 5px;
+        }
+
+        .btn:active{
+            color: white;
+        }
+
+        #last{
+            margin-top: 15px;
+        }
+
+        #last{
+            font-weight: 100;
+            font-size: 1rem;
+        }
+
+        #last a{
+            color: black;
+            text-decoration: none;
+        }
+
+        #last a:hover{
+            color: blue;
+        }
+
+        .shade{
+            background-color: black;
+            height: 13vh;
+            width: 345px;
+            margin-left: 229px;
+            position: absolute;
+            top: 150px;
+            opacity: 40%;
+        }
+
+        .shade img{
+            height: 12vh;
+            padding-top: 3px;
+            padding-left: 60px;
+        }
+
+        h1{
+            color: white;
+            position: absolute;
+            top: 158px;
+            left: 360px;
+            font-size: 3rem;
+            font-family: cursive;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="hero">
+        <div class="img">
+            <img src="Unsplash.avif" alt="Iamge">
+        </div>
+        <div class="content">
+            <p id="one">
+                This is not a real service! You know you need something <br>
+                like this in your life to help you realize your deepest dreams. <br>
+                Sign up know to get started.
+            </p><br>
+
+            <p id="two">
+                You know you want to.
+            </p><br>
+
+            <div class="bx">
+                <p id="three">
+                    Let's do this.
+                </p><br>
+
+                <div id="box">
+                    <input type="text" placeholder="First Name">
+                    <input type="text" placeholder="Last Name">
+                </div>
+
+                <div id="box1">
+                    <input type="text" placeholder="Email">
+                    <input type="text" placeholder="Phone number">
+                </div>
+
+                <div id="box2">
+                    <input type="password" placeholder="Password">
+                    <input type="password" placeholder="Confirm Password">
+                </div>
+            </div>
+
+            <button class="btn">Create Account</button>
+
+            <p id="last"><a href="#">Already have an account? </a> <a href="#">Log in</a></p>
+        </div>
+    </div>
+
+    <div class="shade">
+        <img src="odin-lined.png" alt="Logo">
+    </div>
+    <h1>ODIN</h1>
+</body>
+
+</html>

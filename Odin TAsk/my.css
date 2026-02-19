@@ -1,0 +1,220 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+body {
+  display: flex;
+}
+aside {
+  height: 100vh;
+  width: 20vw;
+  background-color: cadetblue;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+span {
+  display: inline-block;
+  padding-right: 15px;
+  color: white;
+}
+.logo {
+  margin: 20px;
+  display: flex;
+  font-size: 30px;
+  font-weight: 700;
+}
+.logo span {
+  font-size: 30px;
+}
+nav {
+  width: 62%;
+}
+.first {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-weight: 700;
+}
+.first p span,
+.second p span {
+  font-size: 20px;
+}
+.first p,
+.second p {
+  display: flex;
+  align-items: center;
+}
+.second {
+  padding-top: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-weight: 700;
+}
+.up span {
+  color: black;
+}
+
+main {
+  width: 100%;
+  height: 100vh;
+}
+.one {
+  height: 20vh;
+  width: 100%;
+  box-shadow: 2px;
+}
+.up {
+  height: 40%;
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+}
+.up input {
+  width: 45vw;
+  border: none;
+  background-color: #e2e8f0;
+  height: 25px;
+  border-radius: 10px;
+  margin-right: 150px;
+  margin-left: 10px;
+  padding-left: 10px;
+}
+b {
+  margin-left: 15px;
+  font-size: 17px;
+}
+.down {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.left {
+  display: flex;
+  align-items: center;
+}
+.right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.down img {
+  margin-right: 20px;
+}
+button {
+  padding: 8px 25px;
+  border-radius: 17px;
+  border: none;
+  background-color: cadetblue;
+  color: white;
+}
+
+.two {
+  height: 80%;
+  background-color: #e2e8f0;
+  display: flex;
+}
+.project {
+  width: 70%;
+}
+.project > p {
+  margin-top: 10px;
+  margin-left: 20px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+.grid {
+  width: 95%;
+  margin: auto;
+}
+
+.box {
+  width: 320px;
+  height: 130px;
+  background-color: white;
+  position: relative;
+  border-radius: 5px;
+  border-left: 7px solid #fbbf24;
+}
+.box span {
+  position: relative;
+  color: black;
+  top: 10px;
+  left: 200px;
+}
+.box h4 {
+  padding: 20px 60px 0 20px;
+}
+.box p {
+  font-size: 13px;
+  padding: 0px 60px 0 20px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.announcement {
+  width: 100%;
+  position: relative;
+}
+.announcement > p {
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+.announcement .box1 {
+  margin: auto;
+  height: 205px;
+  width: 270px;
+  background-color: white;
+  border-radius: 5px;
+  text-align: left;
+}
+.announcement .box1 h4 {
+  padding-top: 17px;
+  padding-left: 15px;
+  font-size: 12px;
+  padding-right: 20px;
+}
+.announcement .box1 P {
+  padding-left: 15px;
+  font-size: 10px;
+  padding-right: 20px;
+}
+.trending {
+  margin-top: 30px;
+}
+.tren-box {
+  display: flex;
+  align-items: center;
+  padding-top: 10px;
+  padding-left: 15px;
+  padding-right: 20px;
+  gap: 10px;
+}
+.box2 {
+  margin: auto;
+  height: 205px;
+  width: 270px;
+  background-color: white;
+  border-radius: 5px;
+  text-align: left;
+}
+.text {
+  padding-bottom: 10px;
+}
+.box2 h4 {
+  font-size: 12px;
+}
+.box2 p {
+  font-size: 10px;
+}

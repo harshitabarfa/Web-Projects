@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yahoo clone</title>
+    <style>
+        body {
+            font-family: sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 100px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        .main {
+            margin-top: 100px;
+            text-align: center;
+        }
+
+        .first {
+            text-align: center;
+        }
+
+        .first h1 button {
+            height: 50px;
+            width: 800px;
+            border: 1px solid rgba(0, 0, 0, 0.185);
+            border-radius: 40px;
+            color: black;
+            cursor: pointer;
+        }
+
+        .second {
+            text-align: center;
+        }
+
+        .second h1 button {
+            height: 35px;
+            width: 130px;
+            color: black;
+            border: 1px solid rgba(0, 0, 0, 0.185);
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        h2{
+            text-align: center;
+            padding-top: 40px;
+        }
+
+        .trending {
+            width: 500px;
+            border: 2px solid black;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 40px 0;
+            border: 1px solid rgba(0, 0, 0, 0.185);
+            border-radius: 10px;
+            margin-left: 390px;
+        }
+
+        .trending>div {
+            width: 10%;
+        }
+        
+        .left1, .right1, a{
+            text-decoration: none;
+            cursor: pointer;
+        }
+        
+        .left1, .right1, a:hover{
+            color: rgba(137, 43, 226, 0.603);
+        }
+
+        .left1, .right1, p{
+            color: black;
+        }
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">
+                <ul>
+                    <li><img src="Yahoo-Logo.png" width="150px"></li>
+
+                </ul>
+            </div>
+            <div class="right">
+                <ul>
+                    <li>
+                        <img src="Message logo.png" width="30px">
+
+                    </li>
+                    <li>
+                        <img src="App logo.png" width="30px">
+                    </li>
+                    <li>
+                        <img src="Weather logo.png" width="30px">
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="main">
+        <h1>Good afternoon!</h1>
+        <p>Today is January 17.</p>
+    </div>
+
+    <div class="first">
+        <h1><button>Search</button></h1>
+    </div>
+    <div class="second">
+        <h1>
+            <button>Cricket</button>
+            <button>Movies</button>
+            <button>News</button>
+            <button>Finance</button>
+        </h1>
+    </div>
+
+    <h2>Trending Now</h2>
+    <div class="trending">
+        <div class="left1">
+            <p>1.<a href="#">Mahua moitra</a></p>
+            <p>3.<a href="#">Sharad pawar</a></p>
+            <p>5.<a href="#">Ayodhya ram mandir</a></p>
+            <p>7.<a href="#">Richa chadda</a></p>
+            <p>9.<a href="#">Sumit nagal</a></p>
+        </div>
+        <div class="right1">
+            <p>2.<a href="#">Narendra modi</a></p>
+            <p>4.<a href="#">Alia bhatt</a></p>
+            <p>6.<a href="#">IND vs AFG</a></p>
+            <p>8.<a href="#">Big boss</a></p>
+            <p>10.<a href="#">R praggnandhaa</a></p>
+        </div>
+    </div>
+</body>
+
+</html>

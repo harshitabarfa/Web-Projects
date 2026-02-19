@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #212529;
+            font-family: arial, sans-serif;
+        }
+        .first-div ul{
+            display: flex;
+            gap: 25px;
+            margin-right: 20px;
+            justify-content: end;
+        }
+        .first-div ul li a{
+            color: white;
+            text-decoration: none;
+        }
+        .first-div ul li{
+            list-style: none;
+        }
+        img{
+            justify-content: center;
+        }
+        h1{
+            text-align: center;
+            padding-top: 50px;
+        }
+        input{
+            height: 45px;
+            width: 600px;
+            border: 1px solid grey;
+            background-color: transparent;
+            border-radius: 30px;
+            padding-left: 10px;
+            outline: none;
+            color: white;
+        }
+        input::placeholder{
+            color: white;
+            font-family: arial, sans-serif;
+        }
+        .second-div h1 button{
+            height: 35px;
+            width: 130px;
+            background-color: #343a40;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            cursor: pointer;
+        }
+        .second-div h1 button:hover{
+            border: 1px solid white;
+        }
+    </style>
+</head>
+<body>
+    <div class="first-div">
+        <ul>
+            <li><a href="#">Gmail</a></li>
+            <li><a href="#" >Images</a></li>
+            <li><img src="list.svg" height="20px" alt=""></li>
+        </ul>
+    </div>
+    <h1><img src="googlelogo_light_color_272x92dp.png" height="100px" alt=""></h1>
+    <h1><input type="search" placeholder="Search"></h1>
+    <div class="second-div">
+        <h1>
+        <button>Google Search</button>
+        <button>I'm Feeling Lucky</button>
+    </h1>
+    </div>
+</body>
+</html>
